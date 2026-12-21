@@ -1,5 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { api } from "../../api";
+
 
 export default function Login() {
 
@@ -10,7 +12,37 @@ export default function Login() {
         senha: ""
     })
 
+    console.log(import.meta.env.VITE_PUBLIC_API_URL)
+
     const navegate = useNavigate()
+
+    async function login(evento: FormEvent<HTMLFormElement>) {
+        evento.preventDefault();
+
+        console.log("cheguo na funcao")
+
+        if (formData.email && formData.senha) {
+            const payload ={
+                email: formData.email,
+                password: formData.senha,
+
+            }
+
+            try {
+                 await api.post("auth/login", payload)
+navegate("/reserva")
+          
+    
+            } catch (error) {
+                console.log("erro de busca")
+            }
+
+
+        } else {
+            alert("os dados não foram bem inseridos")
+            return
+        }
+    };
 
 
     return (
@@ -42,12 +74,12 @@ export default function Login() {
                     </h2>
 
                     <p className="text-slate-500 text-sm">
-                        Entre na sua conta para gerir as suas viagens e reservas.
+                        Entre na sua conta para gerir as suas viagens e Agendas.
                     </p>
                 </div>
 
                 {/* Formulário */}
-                <form className="space-y-5">
+                <form className="space-y-5" onSubmit={login}>
 
                     {/* Email */}
                     <div>
@@ -145,7 +177,7 @@ export default function Login() {
                 {/* Rodapé */}
                 <div className="border-t border-slate-100 mt-7 pt-5 text-center">
                     <p className="text-xs text-slate-400">
-                        © 2026 Cidrália. Todos os direitos reservados.
+                        © 2026 Cidrália. Todos os direitos agendas.
                     </p>
                 </div>
 

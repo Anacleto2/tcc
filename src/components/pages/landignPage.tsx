@@ -179,7 +179,7 @@ const Navbar: React.FC = () => (
         <a href="#sobre">Sobre nós</a>
       </nav>
       <div className="vf-actions">
-        <a href="#entrar" className="vf-link-plain">Entrar</a>
+        <a href="/login" className="vf-link-plain">Entrar</a>
         <a href="#cadastrar" className="vf-btn vf-btn-primary vf-btn-sm">Cadastrar</a>
       </div>
     </div>
@@ -196,7 +196,7 @@ const Hero: React.FC = () => (
         com a <span className="vf-accent">Viaja Fácil</span>
       </h1>
       <p>
-        Reserve suas viagens dos sonhos com facilidade, segurança e os melhores
+        Agenda suas viagens dos sonhos com facilidade, segurança e os melhores
         preços do mercado
       </p>
       <div className="vf-hero-cta">
@@ -231,11 +231,13 @@ const DestinationCard: React.FC<{ item: Destination }> = ({ item }) => {
           <span className="vf-days"><ClockIcon /> {item.days} dias</span>
         </div>
         <div className="vf-card-footer">
-          <div>
+          <div >
             <small>A partir de</small>
             <strong>{formatPrice(item.price)}</strong>
-          </div>
-          <a href="#reservar" className="vf-btn vf-btn-primary vf-btn-sm">Reservar</a>
+          </div >
+
+               <a href="/login" className="vf-btn vf-btn-primary vf-btn-sm">Agendar</a>  
+          
         </div>
       </div>
     </article>

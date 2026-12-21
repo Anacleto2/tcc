@@ -1,0 +1,6 @@
+$kind: http-request
+url: https://repositorio-backend.repositorio-api.workers.dev/api/v1/auth/validate_bi?bi=007157387BA040
+method: GET
+queryParams:
+  bi: 007157387BA040
+order: 2000

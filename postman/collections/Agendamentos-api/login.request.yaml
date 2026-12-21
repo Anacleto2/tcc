@@ -1,0 +1,4 @@
+$kind: http-request
+url: https://repositorio-backend.repositorio-api.workers.dev/api/v1/trabalhos
+method: GET
+order: 1000
