@@ -359,7 +359,7 @@ export default function Reserva() {
 
                 <div>
                   <label className={labelClass}>
-                    Número do Documento
+                    Número do BI
                   </label>
 
                   <input
