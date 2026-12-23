@@ -7,6 +7,8 @@ import Reservas from "../pages/reservas";
 import PageNotFound from "../pages/pageNotFound";
 import Agendamentos from "../pages/agendamentos";
 import Rotas from "../pages/rotasViagem";
+import Listas from "../pages/listasRotas";
+import Veiculos from "../pages/cadastraVeiculos";
 
 
 export const Routers = () => {
@@ -19,6 +21,8 @@ export const Routers = () => {
         <Route path="/reserva" element={<Reservas />} />
         <Route path="/meusAgendamentos" element={<Agendamentos />} />
         <Route path="/rotas" element={<Rotas />} />
+        <Route path="/listas" element={<Listas/>} />
+        <Route path="/cadastra-veiculos" element={<Veiculos/>} />
 
         <Route path="/*" element={<PageNotFound />} />
 
